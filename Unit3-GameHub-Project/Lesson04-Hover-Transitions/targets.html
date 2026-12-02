@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GameHub Day 4 targets</title>
+<style>
+  body { margin: 0; padding: 24px 16px; font: 16px/1.5 system-ui, "Segoe UI", Arial, sans-serif; color: #1f2933; }
+  main { max-width: 900px; margin: 0 auto; }
+  h1 { font-size: 1.6rem; margin: 0 0 4px; }
+  .lead, .t p { margin: 0 0 12px; color: #4a5565; }
+  .t { margin: 0 0 24px; }
+  .t h2 { font-size: 1.15rem; margin: 0; }
+  .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  @media (max-width: 640px) { .pair { grid-template-columns: 1fr; } }
+  figure { margin: 0; border: 1px solid #d5dbe3; border-radius: 6px; overflow: hidden; }
+  figcaption { font-size: .85rem; font-weight: 600; padding: 4px 10px; background: #eef2f7; }
+  :root{--accent:#f59e0b;--dark:#111827;--primary:#1e3a8a}.pic{font-family:Poppins,system-ui,sans-serif;background:#f5f7fa;margin:0;padding:16px}.bar{background:linear-gradient(135deg,#1e3a8a,#111827);padding:28px;display:flex;gap:16px;justify-content:center;border-radius:8px}.btn{display:inline-block;padding:12px 28px;border:2px solid transparent;border-radius:8px;font-weight:700;text-decoration:none}.btn-primary{background:#f59e0b;color:#111827}.btn-secondary{border-color:#fff;color:#fff}.cards{display:flex;gap:24px}.card{flex:1;background:#fff;padding:20px;border-radius:12px;box-shadow:0 4px 12px rgba(0,0,0,.12);border-top:4px solid #f59e0b}.card h3{margin:0;color:#1e3a8a}.nav{background:#111827;padding:16px 24px;display:flex;gap:24px}.nav a{color:#fff;text-decoration:none}
+</style>
+</head>
+<body>
+<main>
+<h1>GameHub Day 4 targets: hover and transitions</h1>
+<p class="lead">Each step at rest, then while you hover or Tab. Your colours can differ; the panel turns a row green when you try it.</p>
+<section class="t"><h2>Step 1: Button hover</h2><p>Hover Get started. Panel row 1.</p><div class="pair"><figure><figcaption>At rest</figcaption><div class="pic"><div class="bar"><a class="btn btn-primary">Get started</a><a class="btn btn-secondary">Learn more</a></div></div></figure><figure><figcaption>Hover</figcaption><div class="pic"><div class="bar"><a class="btn btn-primary" style="background:#d97706">Get started</a><a class="btn btn-secondary">Learn more</a></div></div></figure></div></section>
+<section class="t"><h2>Step 2: Focus ring</h2><p>Press Tab. Panel row 2.</p><div class="pair"><figure><figcaption>At rest</figcaption><div class="pic"><div class="bar"><a class="btn btn-primary">Get started</a><a class="btn btn-secondary">Learn more</a></div></div></figure><figure><figcaption>Tab</figcaption><div class="pic"><div class="bar"><a class="btn btn-primary" style="outline:3px solid #f59e0b;outline-offset:3px">Get started</a><a class="btn btn-secondary">Learn more</a></div></div></figure></div></section>
+<section class="t"><h2>Step 3: Smooth it</h2><p>Hover, then move away: it eases both ways. Panel row 3.</p><div class="pair"><figure><figcaption>At rest</figcaption><div class="pic"><div class="bar"><a class="btn btn-primary">Get started</a><a class="btn btn-secondary">Learn more</a></div></div></figure><figure><figcaption>Hover</figcaption><div class="pic"><div class="bar"><a class="btn btn-primary" style="background:#d97706">Get started</a><a class="btn btn-secondary">Learn more</a></div></div></figure></div></section>
+<section class="t"><h2>Step 4: Lift</h2><p>Hover any button. Panel row 4.</p><div class="pair"><figure><figcaption>At rest</figcaption><div class="pic"><div class="bar"><a class="btn btn-primary">Get started</a><a class="btn btn-secondary">Learn more</a></div></div></figure><figure><figcaption>Hover</figcaption><div class="pic"><div class="bar"><a class="btn btn-primary" style="background:#d97706;transform:translateY(-2px)">Get started</a><a class="btn btn-secondary">Learn more</a></div></div></figure></div></section>
+<section class="t"><h2>Step 5: Card lift</h2><p>Hover a card. Panel row 5.</p><div class="pair"><figure><figcaption>At rest</figcaption><div class="pic"><div class="cards"><div class="card"><h3>Find teammates</h3></div><div class="card"><h3>Track progress</h3></div><div class="card"><h3>Live chat</h3></div></div></div></figure><figure><figcaption>Hover</figcaption><div class="pic"><div class="cards"><div class="card"><h3>Find teammates</h3></div><div class="card" style="transform:translateY(-6px);box-shadow:0 12px 24px rgba(0,0,0,.16)"><h3>Track progress</h3></div><div class="card"><h3>Live chat</h3></div></div></div></figure></div></section>
+<section class="t"><h2>Step 6: Nav links</h2><p>Hover or Tab to a nav link. Panel row 6.</p><div class="pair"><figure><figcaption>At rest</figcaption><div class="pic"><div class="nav"><a>Features</a><a>About</a><a>Games</a><a>Contact</a></div></div></figure><figure><figcaption>Hover</figcaption><div class="pic"><div class="nav"><a>Features</a><a style="color:#f59e0b">About</a><a>Games</a><a>Contact</a></div></div></figure></div></section>
+</main>
+</body>
+</html>
